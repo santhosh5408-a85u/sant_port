@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Portfolio Website" />
+  <title>Santhosh | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">Santhosh<span>.</span></a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="section hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-tagline">Hello, I'm</p>
+          <h1 class="hero-title">Santhosh</h1>
+          <div class="hero-intro">
+            <h2 class="hero-subtitle">B.Tech ECE Student at IARE</h2>
+            <p class="hero-discipline">Electronics &amp; Communication Engineering</p>
+          </div>
+          <p class="hero-focus">Aspiring Software Engineer | DSA &bull; Java &bull; AI/ML</p>
+          <div class="hero-socials">
+            <a href="mailto:sathosh.gouda5408@gmail.com" class="hero-social-btn" aria-label="Email Santhosh"
+              title="Email Santhosh">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/santhosh-gouda-591b85378" target="_blank" rel="noopener noreferrer"
+              class="hero-social-btn" aria-label="Santhosh's LinkedIn profile" title="LinkedIn Profile">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.65 1.65 0 1 0 0-3.3 1.65 1.65 0 0 0 0 3.3m1.4 9.74v-8.37H5.06v8.37h2.8z" />
+              </svg>
+            </a>
+            <a href="https://github.com/santhosh5408-a85u" target="_blank" rel="noopener noreferrer"
+              class="hero-social-btn" aria-label="Santhosh's GitHub profile" title="GitHub Profile">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image-border">
+            <img src="profile.jpg" alt="Profile Photo" class="hero-image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-content">
+          <p>
+            I’m a 2nd-year ECE student with a strong interest in problem-solving, software development, and technology.
+            I enjoy practicing DSA and coding in Java, and I’m also learning about AI/ML.
+          </p>
+          <p>
+            I like building projects and trying out new technologies. I’m currently open to internship opportunities
+            where I can learn, improve my skills, and gain real-world experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+      <div class="container education-container">
+        <div class="section-header">
+          <h2 class="section-title section-title-small">EDUCATION</h2>
+        </div>
+        <div class="education-list">
+          <div class="education-item">
+            <div class="edu-logo-wrapper">
+              <img src="iare-logo.png" alt="IARE Logo" class="edu-logo" />
+            </div>
+            <div class="edu-details">
+              <h3 class="edu-degree">B.Tech, ECE</h3>
+              <p class="edu-institution">Institute of Aeronautical Engineering (IARE), Hyderabad</p>
+              <p class="edu-meta">2025–2029 <span class="edu-bullet">&bull;</span> CGPA: 9.1</p>
+            </div>
+          </div>
+
+          <div class="education-item">
+            <div class="edu-logo-wrapper">
+              <img src="sri-chaitanya-logo.png" alt="Sri Chaitanya Logo" class="edu-logo" />
+            </div>
+            <div class="edu-details">
+              <h3 class="edu-degree">Class XII, Science</h3>
+              <p class="edu-institution">Sri Chaitanya Junior College</p>
+              <p class="edu-meta">Grade A</p>
+            </div>
+          </div>
+
+          <div class="education-item">
+            <div class="edu-logo-wrapper">
+              <img src="ace-school-logo.png" alt="Ace High School Logo" class="edu-logo" />
+            </div>
+            <div class="edu-details">
+              <h3 class="edu-degree">Class X</h3>
+              <p class="edu-institution">Ace High School</p>
+              <p class="edu-meta">Grade A</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+      <div class="container skills-minimal-container">
+        <div class="section-header">
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">Technologies and tools I’m learning and working with</p>
+        </div>
+        <div class="skills-minimal-list">
+          <!-- 1. Languages -->
+          <div class="skills-minimal-group">
+            <h3 class="skills-group-title">Languages</h3>
+            <p class="skills-group-items">
+              <span>Java</span>
+              <span class="skill-separator">&bull;</span>
+              <span>Python</span>
+              <span class="skill-separator">&bull;</span>
+              <span>JavaScript</span>
+              <span class="skill-separator">&bull;</span>
+              <span>SQL</span>
+            </p>
+          </div>
+
+          <!-- 2. Development -->
+          <div class="skills-minimal-group">
+            <h3 class="skills-group-title">Development</h3>
+            <p class="skills-group-items">
+              <span>HTML</span>
+              <span class="skill-separator">&bull;</span>
+              <span>CSS</span>
+              <span class="skill-separator">&bull;</span>
+              <span>JavaScript</span>
+              <span class="skill-separator">&bull;</span>
+              <span>React.js</span>
+            </p>
+          </div>
+
+          <!-- 3. Tools -->
+          <div class="skills-minimal-group">
+            <h3 class="skills-group-title">Tools</h3>
+            <p class="skills-group-items">
+              <span>Git</span>
+              <span class="skill-separator">&bull;</span>
+              <span>GitHub</span>
+              <span class="skill-separator">&bull;</span>
+              <span>VS Code</span>
+              <span class="skill-separator">&bull;</span>
+              <span>MySQL</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container contact-container">
+        <div class="section-header">
+          <h2 class="section-title section-title-small">CONTACT</h2>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="userName" class="form-label">YOUR NAME</label>
+              <input type="text" id="userName" name="user_name" class="form-input" placeholder="e.g. Alex Morgan"
+                required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="userEmail" class="form-label">YOUR EMAIL</label>
+              <input type="email" id="userEmail" name="user_email" class="form-input"
+                placeholder="e.g. alex@example.com" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="userSubject" class="form-label">SUBJECT</label>
+            <input type="text" id="userSubject" name="user_subject" class="form-input"
+              placeholder="e.g. Project Collaboration" required />
+          </div>
+
+          <div class="form-group">
+            <label for="userMessage" class="form-label">MESSAGE</label>
+            <textarea id="userMessage" name="user_message" class="form-textarea" rows="5"
+              placeholder="Tell me about your idea or project..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submitBtn" class="btn btn-primary submit-btn">
+              Send Message
+            </button>
+          </div>
+
+          <div id="formStatus" class="form-status" aria-live="polite" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="year"></span> Santhosh. Built with HTML, CSS, and JS.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
